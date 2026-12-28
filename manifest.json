@@ -1,0 +1,229 @@
+{
+  "rows": 15710400,
+  "symbol_order": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "XRPUSDT",
+    "ADAUSDT",
+    "LINKUSDT",
+    "ORDIUSDT",
+    "AVAXUSDT",
+    "TRBUSDT",
+    "DOGEUSDT",
+    "1000BONKUSDT",
+    "OPUSDT",
+    "TIAUSDT",
+    "BNBUSDT",
+    "BIGTIMEUSDT",
+    "INJUSDT",
+    "1000LUNCUSDT",
+    "ARBUSDT",
+    "DOTUSDT",
+    "SEIUSDT",
+    "FILUSDT",
+    "NEARUSDT",
+    "JTOUSDT",
+    "WLDUSDT",
+    "MEMEUSDT",
+    "ICPUSDT",
+    "ATOMUSDT",
+    "STXUSDT",
+    "DYDXUSDT",
+    "LTCUSDT",
+    "1000PEPEUSDT",
+    "1000SHIBUSDT",
+    "BCHUSDT",
+    "ETCUSDT",
+    "APTUSDT",
+    "SUIUSDT",
+    "BLURUSDT",
+    "GALAUSDT",
+    "MINAUSDT",
+    "GMTUSDT",
+    "ACEUSDT",
+    "APEUSDT",
+    "SANDUSDT",
+    "IMXUSDT",
+    "FETUSDT",
+    "UNIUSDT",
+    "IOTAUSDT",
+    "RUNEUSDT",
+    "BSVUSDT",
+    "AXSUSDT"
+  ],
+  "first_bar_open_utc": "2024-01-01T00:00:00+00:00",
+  "last_bar_open_utc": "2026-12-26T23:55:00.000Z",
+  "schema": [
+    {
+      "name": "symbol",
+      "type": "string"
+    },
+    {
+      "name": "timestamp",
+      "type": "timestamp[ms, UTC]"
+    },
+    {
+      "name": "open",
+      "type": "float32"
+    },
+    {
+      "name": "high",
+      "type": "float32"
+    },
+    {
+      "name": "low",
+      "type": "float32"
+    },
+    {
+      "name": "close",
+      "type": "float32"
+    },
+    {
+      "name": "volume",
+      "type": "float32"
+    },
+    {
+      "name": "quote_volume",
+      "type": "float32"
+    },
+    {
+      "name": "count",
+      "type": "int64"
+    },
+    {
+      "name": "taker_buy_volume",
+      "type": "float32"
+    },
+    {
+      "name": "taker_buy_quote_volume",
+      "type": "float32"
+    },
+    {
+      "name": "premium_open",
+      "type": "float32"
+    },
+    {
+      "name": "premium_high",
+      "type": "float32"
+    },
+    {
+      "name": "premium_low",
+      "type": "float32"
+    },
+    {
+      "name": "premium_close",
+      "type": "float32"
+    },
+    {
+      "name": "funding_rate",
+      "type": "float64"
+    },
+    {
+      "name": "funding_interval_hours",
+      "type": "int64"
+    },
+    {
+      "name": "funding_time_ms",
+      "type": "int64"
+    }
+  ],
+  "shards": [
+    {
+      "file": "crypto_perp_5m_2024q1.parquet",
+      "rows": 1310400,
+      "first_bar_open_utc": "2024-01-01T00:00:00+00:00",
+      "last_bar_open_utc": "2024-03-31T23:55:00+00:00",
+      "size_bytes": 47962434,
+      "sha256": "8170c1854050fb658911bf5143d7a6edbd06de37f94c1d19851b4897fb4d554b"
+    },
+    {
+      "file": "crypto_perp_5m_2024q2.parquet",
+      "rows": 1310400,
+      "first_bar_open_utc": "2024-04-01T00:00:00+00:00",
+      "last_bar_open_utc": "2024-06-30T23:55:00+00:00",
+      "size_bytes": 47269334,
+      "sha256": "cfc1cfca08eb2533a51608f4fedc5f1ee2c3d8be51200aa9903fb1490cc9fe3c"
+    },
+    {
+      "file": "crypto_perp_5m_2024q3.parquet",
+      "rows": 1324800,
+      "first_bar_open_utc": "2024-07-01T00:00:00+00:00",
+      "last_bar_open_utc": "2024-09-30T23:55:00+00:00",
+      "size_bytes": 47384336,
+      "sha256": "53f3232b630a54945cf4b342274a9d8ea3aeaff0304deb452855dd389c06ebcd"
+    },
+    {
+      "file": "crypto_perp_5m_2024q4.parquet",
+      "rows": 1324800,
+      "first_bar_open_utc": "2024-10-01T00:00:00+00:00",
+      "last_bar_open_utc": "2024-12-31T23:55:00+00:00",
+      "size_bytes": 48199913,
+      "sha256": "d6ea15ecd0f1a7eda065726a3496ff1a8132cb3cb60070394a6f7bb612b01bef"
+    },
+    {
+      "file": "crypto_perp_5m_2025q1.parquet",
+      "rows": 1296000,
+      "first_bar_open_utc": "2025-01-01T00:00:00+00:00",
+      "last_bar_open_utc": "2025-03-31T23:55:00+00:00",
+      "size_bytes": 46691747,
+      "sha256": "55ca977f67b052dedf3e4a8e60220630776d2457f13f9a5679af77fa37023d33"
+    },
+    {
+      "file": "crypto_perp_5m_2025q2.parquet",
+      "rows": 1310400,
+      "first_bar_open_utc": "2025-04-01T00:00:00+00:00",
+      "last_bar_open_utc": "2025-06-30T23:55:00+00:00",
+      "size_bytes": 46824450,
+      "sha256": "87e251d646e0872033cd2600ccffbdf9a2e62f1e277adc20a1ffae855970c4fb"
+    },
+    {
+      "file": "crypto_perp_5m_2025q3.parquet",
+      "rows": 1324800,
+      "first_bar_open_utc": "2025-07-01T00:00:00+00:00",
+      "last_bar_open_utc": "2025-09-30T23:55:00+00:00",
+      "size_bytes": 47279872,
+      "sha256": "b7315d95a5644277fe68d2e2963ba213190188cb955e8b832fb842d2fa83f83d"
+    },
+    {
+      "file": "crypto_perp_5m_2025q4.parquet",
+      "rows": 1324800,
+      "first_bar_open_utc": "2025-10-01T00:00:00+00:00",
+      "last_bar_open_utc": "2025-12-31T23:55:00+00:00",
+      "size_bytes": 47092292,
+      "sha256": "0b286ebdcfeb8998e363072209eb6992b76af105b66f7099dace8510709546be"
+    },
+    {
+      "file": "crypto_perp_5m_2026q1.parquet",
+      "rows": 1296000,
+      "first_bar_open_utc": "2026-01-01T00:00:00+00:00",
+      "last_bar_open_utc": "2026-03-31T23:55:00+00:00",
+      "size_bytes": 45325787,
+      "sha256": "c7510ba1628cce76aeec2533974c2d8e167c9038cbe5f1d08799c92e4277d2ef"
+    },
+    {
+      "file": "crypto_perp_5m_2026q2.parquet",
+      "rows": 1310400,
+      "first_bar_open_utc": "2026-04-01T00:00:00+00:00",
+      "last_bar_open_utc": "2026-06-30T23:55:00+00:00",
+      "size_bytes": 45237802,
+      "sha256": "67e5218639684a611be86eb4bf7efc7f379d2c4a28c9006a8903f2231c35feb1"
+    },
+    {
+      "file": "crypto_perp_5m_2026q3.parquet",
+      "rows": 1324800,
+      "first_bar_open_utc": "2026-07-01T00:00:00+00:00",
+      "last_bar_open_utc": "2026-09-30T23:55:00+00:00",
+      "size_bytes": 45345136,
+      "sha256": "de1de34b66d1843bb25eb63a83786b74802061ec7a195ce72cf56c4289529af6"
+    },
+    {
+      "file": "crypto_perp_5m_2026q4.parquet",
+      "rows": 1252800,
+      "first_bar_open_utc": "2026-10-01T00:00:00+00:00",
+      "last_bar_open_utc": "2026-12-26T23:55:00+00:00",
+      "size_bytes": 43692044,
+      "sha256": "37a411b56f486f79673eae5f7d0a1df48e0ce8e7e6113c9c266ba38102ef122e"
+    }
+  ]
+}
